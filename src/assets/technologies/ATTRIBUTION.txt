@@ -1,0 +1,17 @@
+Iconos de marcas sin otra mención en este archivo: Devicon v2.17.0, https://github.com/devicons/devicon/tree/v2.17.0
+emailjs.svg y typeorm.svg: Devicon, commit 32fe1d3b3f36ad11f90ab94f7db59738139c2bf6.
+Licencia MIT: DEVICON-LICENSE.txt.
+
+cloudinary.svg, springsecurity.svg, testinglibrary.svg, jsonwebtokens.svg y reacthookform.svg: Simple Icons 11.15.0, https://github.com/simple-icons/simple-icons/tree/11.15.0
+Licencia de la colección: SIMPLE-ICONS-LICENSE.txt (CC0). Se ha añadido el color de marca al SVG.
+
+makefile.svg: Material Icon Theme, commit 5aea966e6c80c3db69570e532d6dca604bdb15c6, https://github.com/material-extensions/vscode-material-icon-theme
+Licencia MIT: MATERIAL-ICONS-LICENSE.txt.
+
+mockito.png: logo original publicado por el sitio oficial de Mockito, https://site.mockito.org/ y https://github.com/mockito/mockito.github.io/blob/master/img/logo%402x.png
+tiled.png: icono original de la aplicación, https://github.com/mapeditor/tiled/blob/master/snap/gui/tiled.png
+Los logos y marcas pertenecen a sus respectivos titulares y se usan para identificar las herramientas.
+
+database.svg: SVG genérico del portfolio para representar SQL.
+mockserver.svg: icono funcional dibujado para este portfolio para representar WireMock; no es el logo de la marca WireMock.
+JavaFX utiliza el icono de Java y MockMvc el de Spring, framework al que pertenece.

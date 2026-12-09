@@ -1,0 +1,20 @@
+:root {
+  --background: #faf7f2;
+  --text: #292523;
+  --muted: #6b605c;
+  --accent: #742d40;
+  --accent-hover: #582030;
+  --control-background: #eadde0;
+  --control-hover: #dfc7ce;
+  --control-selected: #e2c6ce;
+  --on-accent: #fff;
+  --line: #ded2cc;
+  --section-spacing: clamp(2rem, 4vw, 3rem);
+  --header-height: 88px;
+  --sidebar-width: 232px;
+  --sans: 'DM Sans', sans-serif;
+  --serif: 'Playfair Display', Georgia, serif;
+  --fc-primary: #0a2342;
+  --fc-background: #f2f2f2;
+  --fc-border: #ddd;
+}

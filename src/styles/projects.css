@@ -1,0 +1,256 @@
+/* Projects: cabecera de la sección y rejilla */
+.projects-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5rem; margin-bottom: 2.5rem; }
+.projects-heading h2 { margin-bottom: 0; }
+.repository-count { display: flex; align-items: center; gap: 1rem; max-width: 270px; padding: .25rem 0 .25rem 1.5rem; border-left: 1px solid var(--line); }
+.repository-count-value { font-family: var(--serif); font-size: 3.75rem; line-height: 1.1; color: var(--accent); font-variant-numeric: lining-nums tabular-nums; }
+.repository-count > span:last-child { color: var(--muted); font-size: .9375rem; line-height: 1.5; }
+.projects-secondary {
+  width: 100%;
+  margin-top: 3rem;
+}
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.projects-secondary > h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ProjectCard */
+.project-card {
+  padding:1.5rem;
+  min-width:0;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:rgb(255 252 248 / 94%);
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start
+}
+.project-card h3 {
+  font-size:1.75rem;
+  letter-spacing:-.03em;
+  margin-bottom:1rem
+}
+.project-card-description {
+  color:var(--muted);
+  margin-bottom:1.5rem
+}
+.project-card-note {
+  font-size:.875rem;
+  color:var(--muted);
+  border-top:1px solid var(--line);
+  padding-top:1.25rem;
+  margin:1.5rem 0 0;
+  width:100%
+}
+.project-card > .eyebrow {
+  margin-bottom: .65rem;
+}
+.project-card-action {
+  min-height: 44px;
+  padding: .65rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 5px;
+  background: var(--control-background);
+  color: var(--accent);
+  font-size: .9375rem;
+  margin-top: auto;
+}
+.project-card-action:hover, .project-card-action:focus-visible { background: var(--control-hover); }
+
+/* ProjectDialog */
+.project-dialog {
+  width: min(1120px, 94vw);
+  max-width: none;
+  max-height: 92dvh;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  color: var(--text);
+  background: var(--background);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.project-dialog::backdrop {
+  background: rgb(25 20 24 / 60%);
+}
+.project-dialog-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.3rem 2rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--background);
+}
+.project-dialog-header .eyebrow {
+  margin-bottom: .3rem;
+  font-size: .875rem;
+}
+.project-dialog-header h2 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+.project-dialog-close {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: .5rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 5px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+.project-dialog-close:hover, .project-dialog-close:focus-visible { background: var(--accent-hover); }
+.project-loading {
+  padding: 2rem;
+}
+
+/* ProjectCaseStudy y ProjectLinks */
+.project-case-study {
+  padding: 2.5rem;
+}
+.project-case-study > p:not(.project-case-focus) {
+  color: var(--muted);
+}
+.project-case-focus {
+  font-family: var(--serif);
+  color: var(--accent);
+  font-size: 1.6rem;
+  line-height: 1.4;
+}
+.project-case-objective { color: var(--muted); }
+.project-case-intro-with-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 2rem;
+  padding-bottom: 2rem;
+}
+.project-case-study > section {
+  padding-block: 2rem;
+  border-top: 1px solid var(--line);
+}
+.project-case-study h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.project-case-sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem 2rem;
+}
+.project-case-sections h4 {
+  font-size: 1.1rem;
+  margin: 0 0 .75rem;
+  line-height: 1.4;
+}
+.project-case-sections p {
+  color: var(--muted);
+  margin: 0;
+}
+.project-case-note {
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--accent);
+  background: #f0e5e6;
+  margin-top: 1.5rem;
+}
+.project-source-details {
+  border-block: 1px solid var(--line);
+  padding-block: 1rem;
+  font-size: .9375rem;
+}
+.project-source-details summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+.project-source-details ul {
+  padding-left: 1.25rem;
+  overflow-wrap: anywhere;
+}
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+  margin-block: 1.5rem;
+}
+.project-links a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-size: .9375rem;
+  padding-block: .4rem;
+}
+
+/* ProjectMedia */
+.project-media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.project-media-grid > :only-child { grid-column: 1 / -1; }
+.project-detail-media { margin-top: 1.5rem; }
+.project-case-sections > article:has(.project-detail-media), .project-case-sections > .project-case-detail-wide { grid-column: 1 / -1; }
+.project-media {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fffcf8;
+}
+.project-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 540px;
+  object-fit: contain;
+  background: #f1eae5;
+}
+.project-media figcaption {
+  padding: .85rem 1rem;
+  font-size: .9375rem;
+  border-top: 1px solid var(--line);
+}
+
+@media(max-width:1100px) {
+  .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media(max-width:650px) {
+  .project-case-intro-with-cover { grid-template-columns: 1fr; gap: 1rem; }
+  .projects-heading { flex-direction: column; align-items: stretch; gap: 1.25rem; margin-bottom: 2rem; }
+  .repository-count { max-width: none; padding: 0; border-left: 0; }
+  .repository-count-value { font-size: 3rem; }
+  .projects-grid, .project-case-sections, .project-media-grid {
+    grid-template-columns: 1fr;
+  }
+  .project-card {
+    padding:1.5rem
+  }
+  .project-case-study {
+    padding: 1.25rem;
+  }
+  .project-dialog {
+    width: 100%;
+    height: 100dvh;
+    max-height: 100dvh;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+  }
+  .project-dialog-header {
+    padding-inline: 1rem;
+  }
+  .project-dialog-header .eyebrow {
+    max-width: 190px;
+  }
+}

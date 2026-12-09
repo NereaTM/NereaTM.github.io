@@ -1,0 +1,116 @@
+/* Timeline */
+.timeline-intro { max-width: 760px; color: var(--muted); margin-bottom: 2.5rem; }
+.timeline-list {
+  list-style:none;
+  padding:0;
+  margin:0
+}
+.timeline-experience { margin-bottom: 2.5rem; }
+.timeline-experience > h3 { font-size: 1.5rem; margin: 0 0 1.5rem; }
+.timeline-education {
+  border-block:1px solid var(--line);
+  padding:1.2rem 0
+}
+.timeline-education summary {
+  cursor:pointer;
+  font-weight:500;
+  color:var(--accent)
+}
+.timeline-education ul {
+  list-style:none;
+  padding:0;
+  margin-bottom:0
+}
+.timeline-education li {
+  display:flex;
+  justify-content:space-between;
+  gap:1.5rem;
+  padding:1.25rem 0;
+  border-top:1px solid var(--line)
+}
+.timeline-education h3 {
+  font-size:1rem;
+  margin:0 0 .4rem
+}
+.timeline-education p,.timeline-education span {
+  font-size:.875rem;
+  color:var(--muted);
+  margin:0
+}
+.timeline-education span {
+  white-space:nowrap
+}
+
+/* TimelineItem */
+.timeline-item {
+  display:grid;
+  grid-template-columns:15rem 1fr;
+  gap:2.5rem;
+  padding-bottom:2.8rem
+}
+.timeline-item-date {
+  font-size:.875rem;
+  color:var(--muted);
+  padding-top:.1rem
+}
+.timeline-item-content {
+  position:relative;
+  padding-left:2rem;
+  border-left:1px solid var(--line)
+}
+.timeline-item-content::before {
+  content:'';
+  position:absolute;
+  left:-5px;
+  top:.5rem;
+  width:9px;
+  height:9px;
+  background:var(--accent);
+  border-radius:50%
+}
+.timeline-item-content .eyebrow {
+  margin-bottom:.5rem
+}
+.timeline-item-content h4 {
+  font-size:1.3rem;
+  margin:0 0 .75rem
+}
+.timeline-item-description {
+  color:var(--muted);
+  max-width:650px;
+  margin-bottom:0
+}
+
+/* TransferableSkills */
+.timeline-skills { margin-top: 2.5rem; }
+.timeline-skills > h3 { font-size: 1.5rem; margin-bottom: 1.5rem; }
+.timeline-skills ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; }
+.timeline-skills li { border-top: 1px solid var(--line); padding-top: 1rem; }
+.timeline-skills h4 { font-size: 1rem; color: var(--accent); margin: 0 0 .5rem; }
+.timeline-skills p { font-size: .9375rem; color: var(--muted); margin: 0; }
+
+@media(max-width:750px) {
+  .timeline-item {
+    grid-template-columns:1fr;
+    gap:.5rem;
+    padding-bottom:2.5rem
+  }
+  .timeline-item-date {
+    margin:0;
+    padding-left:2rem
+  }
+  .timeline-item-content {
+    padding-left:2rem
+  }
+}
+@media(max-width:650px) {
+  .timeline-skills ul {
+    grid-template-columns: 1fr;
+  }
+}
+@media(max-width:500px) {
+  .timeline-education li {
+    flex-direction:column;
+    gap:.5rem
+  }
+}

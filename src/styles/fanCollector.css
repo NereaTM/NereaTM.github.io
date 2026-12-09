@@ -1,0 +1,255 @@
+/* FanCollectorFeatured: proyecto destacado en la sección de proyectos */
+.fc-featured {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fffcf8;
+}
+.fc-featured-copy {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+}
+.fc-featured-copy h3 {
+  font-size: clamp(2.2rem, 4vw, 3.3rem);
+  letter-spacing: -.04em;
+  margin-bottom: 1.25rem;
+}
+.fc-featured-lead {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  color: var(--accent);
+  line-height: 1.5;
+}
+.fc-featured-copy > p:not(.eyebrow):not(.fc-featured-lead) {
+  color: var(--muted);
+}
+.fc-featured-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 2rem;
+}
+.fc-featured-note {
+  font-size: .875rem;
+  margin: 1rem 0 0;
+}
+.fc-featured-preview {
+  align-self: center;
+  margin: 2rem 1.5rem 2rem 0;
+  border: 1px solid var(--fc-border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--fc-background);
+  color: var(--fc-primary);
+  box-shadow: 0 12px 30px rgb(10 35 66 / 7%);
+}
+.fc-featured-strengths {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .5rem 1rem;
+  padding-left: 1.1rem;
+  margin: 1.5rem 0 0;
+  font-size: .9375rem;
+  color: var(--muted);
+}
+.fc-featured-preview .project-media {
+  border: 0;
+  margin: 0;
+}
+
+/* FanCollectorCaseStudy: ficha del TFG */
+.fc-case-study {
+  padding: 2.5rem;
+}
+.fc-case-study h3 {
+  font-size: 1.6rem;
+  letter-spacing: -.025em;
+  margin-bottom: 1.5rem;
+}
+.fc-case-study h4 {
+  margin: 0 0 .75rem;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+.fc-case-study .fc-capture-heading { margin-top: 2rem; }
+.fc-role-permissions { margin: 0 0 1.5rem; }
+.fc-role-permissions > div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem; padding-block: .85rem; border-bottom: 1px solid var(--line); }
+.fc-role-permissions dt { font-weight: 600; color: var(--accent); }
+.fc-role-permissions dd { margin: 0; color: var(--muted); }
+.fc-case-study p {
+  color: var(--muted);
+}
+.fc-case-intro {
+  padding-bottom: 1.5rem;
+  max-width: 800px;
+}
+.fc-case-study .fc-layer-tools {
+  font-size: .875rem;
+  color: var(--accent);
+}
+.fc-case-intro h3 {
+  font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+}
+.fc-case-brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+.fc-case-brand img { flex-shrink: 0; object-fit: contain; }
+.fc-case-brand .eyebrow { margin-bottom: .35rem; }
+.fc-case-brand .fc-case-brand-name {
+  margin-bottom: 0;
+  color: var(--fc-primary);
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+}
+.fc-interface-media > :last-child { grid-column: 1 / -1; }
+.fc-pillar-links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0 0 2rem;
+}
+.fc-pillar-links a {
+  display: flex;
+  flex-direction: column;
+  gap: .65rem;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--control-background);
+  padding: 1rem;
+}
+.fc-pillar-links a:hover, .fc-pillar-links a:focus-visible { background: var(--control-hover); }
+.fc-pillar-links strong {
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+.fc-pillar-links span {
+  font-size: .9375rem;
+  color: var(--muted);
+}
+.fc-case-study > section {
+  padding-block: 2.5rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 8rem;
+}
+.fc-evidence-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem 2rem;
+}
+.fc-evidence-grid > article {
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fffcf8;
+}
+.fc-case-study .fc-source {
+  font-size: .875rem;
+  margin-bottom: 0;
+  overflow-wrap: anywhere;
+}
+.fc-source code, .fc-workflow-files code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.fc-code-evidence {
+  margin-top: 1.5rem;
+  padding-block: 1rem;
+}
+.fc-code-evidence summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+
+/* FanCollectorModel */
+.fc-model-explorer {
+  margin-block: 1.5rem 2rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.fc-entity-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  padding: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.fc-entity-buttons button {
+  min-height: 44px;
+  padding: .5rem .85rem;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: var(--control-background);
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.fc-entity-buttons button:hover, .fc-entity-buttons button:focus-visible { background: var(--control-hover); }
+.fc-entity-buttons button[aria-pressed='true'] {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+.fc-entity-detail {
+  padding: 1.5rem;
+  background: #fffcf8;
+  overflow-wrap: anywhere;
+}
+.fc-entity-detail ul, .fc-join-flow, .fc-workflow-files {
+  padding-left: 1.25rem;
+}
+.fc-relation {
+  font-weight: 500;
+  color: var(--accent);
+}
+
+/* Flujo de unión, pipeline y estado del laboratorio */
+.fc-join-flow li {
+  padding: .3rem 0 .3rem .5rem;
+}
+.fc-pipeline {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding: 1.5rem 0 0 1.25rem;
+}
+.fc-pipeline li {
+  padding-left: .25rem;
+}
+.fc-pipeline li::marker {
+  color: var(--accent);
+}
+.fc-pipeline p {
+  font-size: .9375rem;
+}
+.fc-lab-status {
+  border-left: 3px solid var(--accent);
+  padding: 1rem 1.25rem;
+  background: #f0e5e6;
+  margin-top: 1.5rem;
+}
+
+@media(max-width:850px) {
+  .fc-pillar-links, .fc-pipeline {
+    grid-template-columns: 1fr 1fr;
+  }
+  .fc-featured {
+    grid-template-columns: 1fr;
+  }
+  .fc-featured-preview {
+    margin: 0 1.5rem 1.5rem;
+  }
+}
+@media(max-width:650px) {
+  .fc-evidence-grid, .fc-pipeline {
+    grid-template-columns: 1fr;
+  }
+  .fc-case-study {
+    padding: 1.25rem;
+  }
+}
