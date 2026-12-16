@@ -22,7 +22,7 @@ export default function Hero() {
           </div>
         </div>
         <div className="hero-portrait-composition">
-          <span className="hero-photo-index" aria-hidden="true">01 / detrás del código</span>
+          <span className="hero-photo-index" aria-hidden="true">Detrás del código</span>
           <div className="hero-portrait-frame">
             <img
               className="hero-portrait"
