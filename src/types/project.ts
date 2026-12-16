@@ -1,11 +1,11 @@
-export interface ProjectDetail {
+interface ProjectDetail {
   title: string;
   text: string;
   mediaKey?: string;
   fullWidth?: boolean;
 }
 
-export interface ProjectLink {
+interface ProjectLink {
   label: string;
   url: string;
 }

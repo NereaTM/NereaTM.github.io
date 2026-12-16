@@ -1,6 +1,5 @@
 import TimelineItem from './TimelineItem';
-import TransferableSkills from './TransferableSkills';
-import { education, timeline } from '../../data/timeline';
+import { education, timeline, transferableSkills } from '../../data/timeline';
 
 export default function Timeline() {
   return (
@@ -28,7 +27,15 @@ export default function Timeline() {
           ))}
         </ul>
       </details>
-      <TransferableSkills />
+      <div className="timeline-skills" aria-labelledby="timeline-skills-title">
+        <h3 id="timeline-skills-title">Lo que aporto al equipo.</h3>
+        <ul>
+          {transferableSkills.map(skill => <li key={skill.title}>
+            <h4>{skill.title}</h4>
+            <p>{skill.description}</p>
+          </li>)}
+        </ul>
+      </div>
     </section>
   );
 }

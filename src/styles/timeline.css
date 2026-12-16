@@ -81,7 +81,7 @@
   margin-bottom:0
 }
 
-/* TransferableSkills */
+/* Lo que aporto al equipo */
 .timeline-skills { margin-top: 2.5rem; }
 .timeline-skills > h3 { font-size: 1.5rem; margin-bottom: 1.5rem; }
 .timeline-skills ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; }
