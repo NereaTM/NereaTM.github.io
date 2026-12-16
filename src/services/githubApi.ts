@@ -1,4 +1,7 @@
-import type { RepositoryCountCache } from '../types/github';
+interface RepositoryCountCache {
+  count: number;
+  fetchedAt: number;
+}
 
 export const GITHUB_CACHE_TTL = 15 * 60 * 1000;
 const CACHE_KEY = 'nerea-portfolio:github-repository-count:v1';

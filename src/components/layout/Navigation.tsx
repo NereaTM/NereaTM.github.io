@@ -37,7 +37,7 @@ export default function Navigation({ open, onNavigate }: { open: boolean; onNavi
 
   return (
     <nav id="main-navigation" aria-label="Navegación principal" className="header-nav" data-open={open}>
-      {links.map((link, index) => <a key={link.href} href={link.href} aria-current={active === link.href ? 'location' : undefined} onClick={onNavigate}><span className="nav-number" aria-hidden="true">{String(index).padStart(2, '0')}</span>{link.label}</a>)}
+      {links.map((link) => <a key={link.href} href={link.href} aria-current={active === link.href ? 'location' : undefined} onClick={onNavigate}>{link.label}</a>)}
       <a
         href={profile.github}
         className="nav-github"

@@ -45,7 +45,6 @@
   align-items: center;
   gap: .85rem;
 }
-.nav-number { font-family: monospace; font-size: .75rem; color: var(--muted); }
 .header-nav a[aria-current='location'] { color: var(--accent); font-weight: 600; }
 .sidebar-note { display: none; }
 .header-menu-toggle {
